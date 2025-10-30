@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DTCC CTM Simulator</title>
+</head>
+<body>
+    <h1>DTCC CTM Simulator</h1>
+
+    <h2>Submit Trade</h2>
+    <form id="trade-form">
+        <label for="security">Security:</label><br>
+        <input type="text" id="security" name="security"><br>
+        <label for="quantity">Quantity:</label><br>
+        <input type="number" id="quantity" name="quantity"><br>
+        <label for="price">Price:</label><br>
+        <input type="number" step="0.01" id="price" name="price"><br>
+        <label for="side">Side:</label><br>
+        <select id="side" name="side">
+            <option value="Buy">Buy</option>
+            <option value="Sell">Sell</option>
+        </select><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>Trade Status</h2>
+    <div id="trade-status"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
